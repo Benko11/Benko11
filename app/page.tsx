@@ -371,7 +371,6 @@ const App: React.FC = () => {
               <div className="flex items-center justify-between text-[10px] tracking-widest text-gray-500 mb-4 uppercase border-b border-white/5 pb-2 group-hover:border-blue-500/30 group-hover:text-blue-400 transition-colors">
                 <span className="flex items-center gap-2">
                   {item.type === "LOG" && <FileText size={10} />}
-                  {item.type === "SYS_NOTE" && <Cpu size={10} />}
                   {item.type === "SECRET" && <Hash size={10} />}
                   {item.type} // {item.id}
                 </span>
@@ -386,12 +385,6 @@ const App: React.FC = () => {
                 className="text-sm leading-relaxed text-gray-400 group-hover:text-gray-300"
                 dangerouslySetInnerHTML={{ __html: item.body }}
               />
-
-              {item.footer && (
-                <div className="mt-6 text-[10px] text-blue-500/50 font-mono">
-                  {item.footer}
-                </div>
-              )}
             </article>
           ))}
         </div>
